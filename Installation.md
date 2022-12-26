@@ -1,4 +1,4 @@
-// TODO: list BONELAB video tutorial here
+## Text Installation Tutorial
 
 There are currently 2 methods of installation, both are mostly the same, though one is better suited for large games or ones with data you need to save.
 
