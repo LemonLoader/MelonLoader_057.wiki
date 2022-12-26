@@ -1,0 +1,1 @@
+[The MelonWiki is still accurate, please use that for reference.](https://melonwiki.xyz/#/android/mod_development)
