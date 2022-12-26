@@ -1,3 +1,7 @@
+## Video Installation Tutorials
+- [BONELAB Specific (ADB Bridge)](https://youtu.be/uYvJ6V1qMMA)
+- [ADB Bridge (still kinda bl specific but good enough)](https://youtu.be/UQsKnoXFaeA)
+
 ## Text Installation Tutorial
 
 There are currently 2 methods of installation, both are mostly the same, though one is better suited for large games or ones with data you need to save.
