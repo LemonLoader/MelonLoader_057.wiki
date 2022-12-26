@@ -3,5 +3,6 @@
   - [Standard](Installation#standard)
   - [ADB Bridge](Installation#adb-bridge)
 - [**Mod Installation and Preferences**](Mod-Installation-and-Preferences)
-- [**Mod Development and Debugging**](Mod-Development-and-Debugging)
+- [**Logging and Debugging**](Logging-and-Debugging)
+- [**Mod Development**](Mod-Development)
 - [**Compilation**](Compilation)
