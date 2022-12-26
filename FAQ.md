@@ -1,0 +1,4 @@
+- Q: Why do you need a PC to save game data and obbs?
+  - A: Android doesn't allow apps to uninstall another app while keeping that data. The workaround is to call onto ADB to handle that instead of the app on-device.
+- Q: Why mod no work??
+  - A: ¯\_(ツ)_/¯
