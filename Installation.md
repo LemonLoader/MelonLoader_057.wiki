@@ -21,6 +21,7 @@ There are currently 2 methods of installation, both are mostly the same, though 
 6. When asked to uninstall the game, choose Yes
 7. When asked to install the game, choose Install, and once it's installed, choose Done.
 8. If the game was successfully patched, the patch button should just say "Patched"
+9. Start the game, depending on the size of the game, the first boot can take from 1 to 20+ minutes. Be patient, and hope it doesn't crash.
 
 ## ADB Bridge
 0. Download the installer APK and ADB Bridge from the [releases](https://github.com/LemonLoader/MelonLoader/releases/latest).
@@ -37,3 +38,4 @@ There are currently 2 methods of installation, both are mostly the same, though 
      - After a bit, it will say `COMPLETED+DISCONNECTED`
 8. Once done, a installation prompt will appear on your device, choose Install
 9. If the game was successfully patched, the patch button should just say "Patched"
+10. Start the game, depending on the size of the game, the first boot can take from 1 to 20+ minutes. Be patient, and hope it doesn't crash.
