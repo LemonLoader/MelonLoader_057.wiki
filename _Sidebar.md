@@ -2,5 +2,5 @@
 - [**Installation**](Installation)
   - [Standard](Installation#standard)
   - [ADB Bridge](Installation#adb-bridge)
-- [**Debugging**](Debugging)
+- [**Mod Development and Debugging**](Mod-Development-and-Debugging)
 - [**Compilation**](Compilation)
