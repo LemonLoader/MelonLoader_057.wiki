@@ -8,3 +8,4 @@
   - [File](Logging#file-logging)
 - [**Mod Development**](Mod-Development)
 - [**Compilation**](Compilation)
+- [**FAQ**](FAQ)
