@@ -46,3 +46,6 @@ There are currently 2 methods of installation, both are mostly the same, though 
 8. Once done, a installation prompt will appear on your device, choose Install
 9. If the game was successfully patched, the patch button should just say "Patched"
 10. Start the game, depending on the size of the game, the first boot can take from 1 to 20+ minutes. Be patient, and hope it doesn't crash.
+
+### QUEST USERS: Post-installation notice
+Oculus will give you popups after installation and usually after starting the game about how it has been modified and warn you of potential risks. LemonLoader itself is entirely open-source and won't steal your account or get you banned.
