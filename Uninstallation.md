@@ -1,0 +1,1 @@
+Currently, the only way to remove LemonLoader from a game is to reinstall the game.
