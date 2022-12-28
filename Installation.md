@@ -1,3 +1,7 @@
+## NOTICE
+LemonLoader developers are not responsible for broken games, lost save data, account bans, etc. Use at your own risk.
+
+
 ## Video Installation Tutorials
 - [BONELAB Specific (ADB Bridge)](https://youtu.be/uYvJ6V1qMMA)
 - [ADB Bridge (still kinda bl specific but good enough)](https://youtu.be/UQsKnoXFaeA)
