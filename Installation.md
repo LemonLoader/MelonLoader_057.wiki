@@ -3,8 +3,8 @@ LemonLoader developers are not responsible for broken games, lost save data, acc
 
 
 ## Video Installation Tutorials
-- [BONELAB Specific (ADB Bridge)](https://youtu.be/uYvJ6V1qMMA)
-- [ADB Bridge (still kinda bl specific but good enough)](https://youtu.be/UQsKnoXFaeA)
+- [ADB Bridge (2012 Edition)](https://youtu.be/uYvJ6V1qMMA)
+- [ADB Bridge (no voice/text instructions)](https://youtu.be/UQsKnoXFaeA)
 
 ## Text Installation Tutorial
 
