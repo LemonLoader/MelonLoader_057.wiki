@@ -1,4 +1,5 @@
 **SideQuest users**, the `/sdcard/`path is the first path your start in when opening the file explorer, don't get confused by that
+
 ![SideQuest pathing](https://i.imgur.com/t4MTTZe.png)
 
 - Mod DLLs can be placed in `/sdcard/Android/data/<package name>/files/Mods`
