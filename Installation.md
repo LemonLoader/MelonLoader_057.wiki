@@ -18,10 +18,9 @@ There are currently 2 methods of installation, both are mostly the same, though 
      - Cons: Requires a (Windows) PC that supports .NET 6
 
 ## Standard
- - **NOTICE:** Using this method you will lose any data stored in `Android/data/<package name>` and `Android/obb/<package name>`
- - If there is any valuable data in these folders, back them up before you proceed
+ - **NOTICE:** Using this method you will lose any data stored in `Android/data/<package name>` and `Android/obb/<package name>`. If there is any valuable data in these folders, back them up before you proceed
 
- - Using this method WILL break BONELAB. Only use the ADB Bridge method with patching BONELAB.
+ - **Using this method WILL break BONELAB. Only use the ADB Bridge method with patching BONELAB.**
 
 0. Download the installer APK from the [releases](https://github.com/LemonLoader/MelonLoader/releases/latest).
 1. Install the APK onto your device, you can do this on device, through ADB, etc.
