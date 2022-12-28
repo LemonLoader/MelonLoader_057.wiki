@@ -3,6 +3,7 @@
   - [Standard](Installation#standard)
   - [ADB Bridge](Installation#adb-bridge)
   - [Quest User Notice](Installation#quest-users-post-installation-notice)
+- [**Uninstallation**](Uninstallation)
 - [**Mod Installation and Preferences**](Mod-Installation-and-Preferences)
 - [**Logging**](Logging)
   - [Realtime](Logging#realtime-logging)
