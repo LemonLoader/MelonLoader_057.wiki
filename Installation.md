@@ -1,10 +1,10 @@
-## NOTICE
+## Disclaimer
 LemonLoader developers are not responsible for broken games, lost save data, account bans, etc. Use at your own risk.
-
 
 ## Video Installation Tutorials
 - [ADB Bridge (2012 Edition)](https://youtu.be/uYvJ6V1qMMA)
 - [ADB Bridge (no voice/text instructions)](https://youtu.be/UQsKnoXFaeA)
+- Note: I plan on making proper tutorials with voice instructions, but I am both lazy and not a fan of speaking so...
 
 ## Text Installation Tutorial
 
