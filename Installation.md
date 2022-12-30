@@ -36,6 +36,8 @@ There are currently 2 methods of installation, both are mostly the same, though 
 9. Start the game, depending on the size of the game, the first boot can take from 1 to 20+ minutes. Be patient, and hope it doesn't crash.
 
 ## ADB Bridge
+ - **⚠️ NOTICE ⚠️:** Apparently people can't follow instructions well, but if you use this method, I recommend at minimum backing up the folder `Android/data/<package name>` in case something goes wrong.
+
 0. Download the installer APK and ADB Bridge from the [releases](https://github.com/LemonLoader/MelonLoader/releases/latest).
 0. Connect your device to your PC with a USB cable, making sure USB Debugging is enabled and your PC is trusted.
 1. Install the APK onto your device, you can do this on device, through ADB, etc.
