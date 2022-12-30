@@ -47,7 +47,7 @@ There are currently 2 methods of installation, both are mostly the same, though 
 4. Wait for the patch to finish, make sure your device doesn't turn off
      - Some games can take an absurdly long time to patch (dex specifically). I don't know why, just wait
 5. When prompted about the ADB Bridge, choose Yes
-     - ⚠️ Do NOT click `Use Standard Uninstall` on the next screen that pops up, this will revert to the standard method, which will remove all game data and obb files.
+     - ⚠️ Do **NOT** click `Use Standard Uninstall` on the next screen that pops up, this will revert to the standard method, which will remove all game data and obb files.
 6. On your PC, open the ADB Bridge (using `LemonADBBridge.exe` if that isn't obvious)
 7. Under `Available Devices`, choose your device and select `Confirm Device`
      - After a bit, it will say `COMPLETED+DISCONNECTED`
