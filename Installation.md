@@ -2,9 +2,9 @@
 LemonLoader developers are not responsible for broken games, lost save data, account bans, etc. Use at your own risk.
 
 ## Video Installation Tutorials
+- [Standard (BONELAB Specific)](https://youtu.be/v2BhWfnzwm4)
+- [ADB Bridge (no text/voice instructions)](https://youtu.be/UQsKnoXFaeA)
 - [ADB Bridge (2012 Edition)](https://youtu.be/uYvJ6V1qMMA)
-- [ADB Bridge (no voice/text instructions)](https://youtu.be/UQsKnoXFaeA)
-- Note: I plan on making proper tutorials with voice instructions, but I am both lazy and not a fan of speaking so...
 
 ## Text Installation Tutorial
 
@@ -13,14 +13,13 @@ There are currently 2 methods of installation, both are mostly the same, though 
 - [Installation (Standard)](#standard)
      - Pros: All on device, no PC required
      - Cons: Lose all game data and obbs, if they exist
+       - Unless your device allows apps to access each others data, this allows BONELAB to work via this method!
 - [Installation (ADB Bridge)](#adb-bridge)
      - Pros: Keep all game data, including obbs
      - Cons: Requires a (Windows) PC that supports .NET 6
 
 ## Standard
- - **⚠️ NOTICE ⚠️:** Using this method you will lose any data stored in `Android/data/<package name>` and `Android/obb/<package name>`. If there is any valuable data in these folders, back them up before you proceed
-
- - ⚠️⚠️Using this method WILL break BONELAB. Only use the ADB Bridge method when patching BONELAB.⚠️⚠️
+ - **⚠️ NOTICE ⚠️:** Using this method you may lose any data stored in `Android/data/<package name>` and `Android/obb/<package name>`. If there is any valuable data in these folders, back them up before you proceed
 
 0. Download the installer APK from the [releases](https://github.com/LemonLoader/MelonLoader/releases/latest).
 1. Install the APK onto your device, you can do this on device, through ADB, etc.
@@ -47,7 +46,7 @@ There are currently 2 methods of installation, both are mostly the same, though 
 4. Wait for the patch to finish, make sure your device doesn't turn off
      - Some games can take an absurdly long time to patch (dex specifically). I don't know why, just wait
 5. When prompted about the ADB Bridge, choose Yes
-     - ⚠️ Do **NOT** click `Use Standard Uninstall` on the next screen that pops up, this will revert to the standard method, which will remove all game data and obb files.
+     - ⚠️ Do **NOT** click `Use Standard Uninstall` on the next screen that pops up, this will revert to the standard method, which may remove all game data and obb files.
 6. On your PC, open the ADB Bridge (using `LemonADBBridge.exe` if that isn't obvious)
 7. Under `Available Devices`, choose your device and select `Confirm Device`
      - After a bit, it will say `COMPLETED+DISCONNECTED`
