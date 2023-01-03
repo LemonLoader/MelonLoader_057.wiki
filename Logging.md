@@ -6,4 +6,4 @@
 
 ## File Logging
 - Log files are located in `/sdcard/Android/data/<package name>/files/melonloader/etc/Logs`
-- `Latest.log` (from the latest start of the game) is located in `/sdcard/Android/data/<package name>/files/melonloader/etc`
+- `Latest.log` (from the latest start of the game) is located at `/sdcard/Android/data/<package name>/files/melonloader/etc/Latest.log`
