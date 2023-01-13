@@ -2,5 +2,7 @@
   - A: Android doesn't allow apps to uninstall another app while keeping that data. The workaround is to call onto ADB to handle that instead of the app on-device.
 - Q: Does this work on emulators such as Bluestacks?
   - A: With the release builds, no. There are ways to get it working, but they are very janky and still can randomly crash. See [this commit](https://github.com/LemonLoader/MelonLoader/commit/af39e7c9cfd3bf861338059849e570613fe7b6fc) for more information.
+- Q: Does this work with game X or Y?
+  - [Try it and see](https://tryitands.ee/)
 - Q: Why mod no work??
   - A: ¯\\\_(ツ)\_/¯
