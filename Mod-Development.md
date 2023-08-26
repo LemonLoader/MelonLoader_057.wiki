@@ -1,4 +1,6 @@
-[The MelonWiki is still accurate, please use that for reference.](https://melonwiki.xyz/#/android/mod_development)
+[The MelonWiki is mostly accurate, please use that for reference.](https://melonwiki.xyz/#/android/mod_development)
+
+However, do not use .NET 6 for mods. Lemon is still based on MelonLoader 0.5.7, which uses .NET Framework 4.7.2 for Il2Cpp mods.
 
 One addition, to check if the user is running Lemon you can use either
   - `MelonUtils.CurrentPlatform == (MelonPlatformAttribute.CompatiblePlatforms)3` if you're using base MelonLoader assemblies
