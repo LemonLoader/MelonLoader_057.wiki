@@ -6,7 +6,7 @@ LemonLoader developers are not responsible for broken games, lost save data, acc
 ## Video Installation Tutorials
 - N/A
 
-## Standard
+## Text Installation Tutorial
 0. Download the installer APK from the [releases](https://github.com/LemonLoader/MelonLoader/releases/latest).
 1. Install the APK onto your device, you can do this on device, through ADB, SideQuest, etc.
 2. On your device, open Lemon Installer
