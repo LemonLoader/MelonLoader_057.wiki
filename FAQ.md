@@ -1,8 +1,10 @@
-- Q: Why do you need a PC to save game data and obbs?
-  - A: Android doesn't allow apps to uninstall another app while keeping that data. The workaround is to call onto ADB to handle that instead of the app on-device.
 - Q: Does this work on emulators such as Bluestacks?
-  - A: With the release builds, no. There are ways to get it working, but they are very janky and still can randomly crash. See [this commit](https://github.com/LemonLoader/MelonLoader/commit/af39e7c9cfd3bf861338059849e570613fe7b6fc) for more information.
+  - With Lemon 0.2.0, there is a very basic implementation of emulator support, however it is very unstable and I do not recommend using it.
+  - To activate the emulator mode, put a file named `isEmulator.txt` in `/sdcard/Android/data/<package name>/files/`
 - Q: Does this work with game X or Y?
   - [Try it and see](https://tryitands.ee/)
+- Q: Can I have Lemon auto-install mods or other files
+  - With Lemon 0.2.0, yes! Inside the decompiled patched APK, create the folder `assets/copyToData` and fill it with the files you want copied.
+  - Example: The file at `assets/copyToData/Mods/TestMod.dll` will be copied to `/sdcard/Android/data/<package name>/files/Mods/TestMod.dll`
 - Q: Why mod no work??
-  - A: ¯\\\_(ツ)\_/¯
+  - ¯\\\_(ツ)\_/¯
