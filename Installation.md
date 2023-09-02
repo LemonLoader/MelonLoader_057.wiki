@@ -15,6 +15,7 @@ LemonLoader developers are not responsible for broken games, lost save data, acc
 5b. Wait for Lemon to restore your game files, this will only happen if you have pre-existing game files.
 6. When asked to install the game, choose Install, and once it's installed, choose Done.
 7. If the game was successfully patched, the patch button should just say "Patched"
+   - Oculus' UI may get confused at this point and say the game is not installed. To fix this, just restart your headset
 8. Start the game, depending on the size of the game, the first boot can take from 1 to 20+ minutes. Be patient, and hope it doesn't crash.
 
 ### QUEST USERS: Post-installation notice
